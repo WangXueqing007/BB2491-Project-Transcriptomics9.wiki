@@ -1,1 +1,0 @@
-1. What do we know about the initial samples? Do we have any information about which are (or how many) biological/technical replicates, or shall we figure them out all by ourselves?

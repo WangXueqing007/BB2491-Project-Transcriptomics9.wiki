@@ -32,6 +32,4 @@ Additional notes:
 
 - Differential Expression Analysis can be done by DESeq quickly. After that we can compare the results with previous studies i.e. the TCSBN network database. Depending on the quality of result we will get, we can make PCA plots or build network based on our own findings, and analyze the result in our own way (e.g. if we choose the top 100 genes in each of the four conditions, will we see difference in the gene categories and/or co-expression stages?).
 
-- 
-
 

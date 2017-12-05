@@ -1,3 +1,0 @@
-1128-1 What do we know about the initial samples? Do we have any information about which are (or how many) biological/technical replicates, or shall we figure them out all by ourselves?
-1128-2 What does "cleaning up data" mean in detail?
-1129-1 For files like "raw_count_data.txt" and "metadata.txt"--how does every line look like (in a string), are the two columns separated by a space or something else?

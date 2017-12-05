@@ -1,6 +1,4 @@
-Nov 29th: The different columns in data files are divided by a space.
-
-Nov 29th First Meeting Summary
+Nov 28th, Tue, First Meeting Summary
 Project aim: Understanding transcriptional changes in HCC progression.
 Initial timeline setting:
 Week49 (Nov 27th- Dec 3rd): Preparation (Processing) of the data
@@ -27,4 +25,12 @@ Additional notes:
 - We need to combine the transcripts into identified genes. Example mapping files can be seen from Ensembl GTF human file.
 - Differential Expression Analysis can be done by DESeq quickly. After that we can compare the results with previous studies i.e. the TCSBN network database. Depending on the quality of result we will get, we can make PCA plots or build network based on our own findings, and analyze the result in our own way (e.g. if we choose the top 100 genes in each of the four conditions, will we see difference in the gene categories and/or co-expression stages?).
 
+Nov 29th: The different columns in data files are divided by a space.
+
+
+
+Questions.
+1128-1 What do we know about the initial samples? Do we have any information about which are (or how many) biological/technical replicates, or shall we figure them out all by ourselves?
+1128-2 What does "cleaning up data" mean in detail?
+1129-1 For files like "raw_count_data.txt" and "metadata.txt"--how does every line look like (in a string), are the two columns separated by a space or something else?
 

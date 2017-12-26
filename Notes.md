@@ -3,7 +3,7 @@ Dec 17th:
 ->convert a string into a list
 
 Dec 26th:
-* **"else" is only connected to the nearest "if".**
-1. e.g.:
+1. **"else" is only connected to the nearest "if".**
+* e.g.:
 `cleaning_data_stage2.py, csv3`
-* Q: The opened file doesn't work in several lines later. Why?
+2. Q: The opened file doesn't work in several lines later. Why?

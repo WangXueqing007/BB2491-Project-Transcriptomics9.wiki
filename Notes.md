@@ -7,3 +7,4 @@ Dec 26th:
 * e.g.:
 `cleaning_data_stage2.py, csv3`
 2. Q: The opened file doesn't work in several lines later. Why?
+3. Problem recorded: The cleaned up data count has 88 columns, including the TranscriptID column. But it should be 89 columns right??

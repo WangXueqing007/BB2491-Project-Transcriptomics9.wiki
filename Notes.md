@@ -11,4 +11,9 @@ Dec 26th:
 
 Dec 27th:
 1. 11.11 am->installed pandas successfully.
-2. 
+
+Dec 28th:
+1. Note: You cannot read lines in two different files within the same "for"loop!
+***e.g.:
+***
+

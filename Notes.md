@@ -15,5 +15,14 @@ Dec 27th:
 Dec 28th:
 1. Note: You cannot read lines in two different files within the same "for"loop!
 ***e.g.:
+
+***`for line1 in f_atlas:`
+    `line1=line1.strip().split('\t')`
+    `#print(line1[2])`
+      `for line2 in f_before:`
+        `if line2[0]==line1[2]:`
+            `print(line2[0])`
+Will only print out the lines in f_before once.
 ***
+
 

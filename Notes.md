@@ -27,5 +27,4 @@ Will only print out the lines in f_before once.
 
 Jan 1st:
 The number of pathways I got(KEGG, go) is more than Dimitri's result. Haven't figure out why...
-***
 For now, just use Dimitri's result to do downstream analysis.

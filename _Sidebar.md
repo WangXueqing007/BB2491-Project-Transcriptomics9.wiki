@@ -22,7 +22,7 @@ Nov 30th
 Nov 28th-29th    
 Nov 24th     
 
-### Group meeting notes:
+### Group meeting notes (shared in the group):
 Dec 13th, 2017   
 Dec 11st, 2017    
 Dec 06th, 2017   

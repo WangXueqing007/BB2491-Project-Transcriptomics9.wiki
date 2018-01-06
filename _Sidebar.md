@@ -27,4 +27,4 @@ Dec 13th, 2017
 Dec 11st, 2017    
 Dec 06th, 2017   
 Nov 30th, 2017    
-Nov 28th, 2017  
+[Nov 28th, 2017](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/1st-Meeting-Notes,-Nov-28th)  

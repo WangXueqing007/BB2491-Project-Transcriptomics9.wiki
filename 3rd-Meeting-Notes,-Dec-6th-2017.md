@@ -7,5 +7,5 @@
 > 5. David--Enrichment analysis, requiring list of genes, can try to get results from different pathway databases (e.g. GO, KEGG, from MSigDB).     
 > 6. If have time, look into other tools (e.g. edgeR, Sle)    
 
-> (Inspiration by Lukas) ANOVA test on each gene → Python ← stats models    
-> (Inspiration by Lukas) LIMMA for each pairwise comparison  
+> (Inspired by Lukas) ANOVA test on each gene → Python ← stats models    
+> (Inspired by Lukas) LIMMA for each pairwise comparison  

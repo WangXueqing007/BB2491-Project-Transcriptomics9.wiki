@@ -22,6 +22,8 @@ Nov 30th
 Nov 28th-29th    
 Nov 24th     
 
+***
+
 ### Group meeting notes (shared in the group):
 [Dec 13rd, 2017](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/5th-Meeting-Notes,-Dec-13rd)   
 [Dec 11st, 2017](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/4th-Meeting-Notes,-Dec-11st)    

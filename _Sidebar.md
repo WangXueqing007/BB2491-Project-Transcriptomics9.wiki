@@ -20,7 +20,7 @@ Dec 04th-10th
 #### Week 48, 2017   
 Nov 30th     
 Nov 28th-29th    
-Nov 24th     
+[Nov 24th](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/Nov-24th)     
 
 ***
 

@@ -4,7 +4,7 @@
 #### Week 03, 2018        
 [Jan 15th(A final wrap-up)]()         
 #### Week 02, 2018     
-[Jan 12nd-14th]()        
+[Jan 12nd-14th](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/Jan-12nd-14th)        
 [Jan 11st](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/Jan-11st)     
 [Jan 9th]()   
 #### Week 01, 2018       

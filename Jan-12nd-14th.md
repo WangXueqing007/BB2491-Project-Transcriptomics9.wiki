@@ -24,7 +24,7 @@ formation.
    > #### NC volcano plot:       
    > ![NC volcano](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Plots/from_others/volcanoNC.png)
    > * A bunch of up- or down-regulated genes detected.      
-   > * PNPLA3, PCSK9 and FASN: either potential or FDA-approved drug targets, are strongly involved in the metabolism of fatty acids. Further info I collected: [PNPLA3, PCSK9 and FASN]()       
+   > * PNPLA3, PCSK9 and FASN: either potential or FDA-approved drug targets, are strongly involved in the metabolism of fatty acids. Further info I collected: [PNPLA3, PCSK9 and FASN](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/PNPLA3,-PCSK9,-FASN-info)       
    > * While multiple new mechanisms have been implicated in the development of HCC in NASH, further prospective long-term studies are needed to validate these findings.       
    > #### KEGG pathway network in all stages:           
    > ![Network](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Plots/from_others/Network_done_v2.png)     

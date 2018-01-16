@@ -1,10 +1,14 @@
 ## Contents   
 
 ### Diaries
-#### Week 01, 2018  
-Jan 3rd-6th       
-Jan 2nd    
-Jan 1st    
+#### Week 01, 2018     
+[Jan 15th(A final wrap-up)]()
+[Jan 13rd-14th]()        
+[Jan 11st-12nd]()     
+[Jan 9th]()     
+[Jan 3rd-6th]()       
+[Jan 2nd]()    
+[Jan 1st]()    
 #### Week 52, 2017    
 [Dec 29th]()   
 [Dec 28th]()    

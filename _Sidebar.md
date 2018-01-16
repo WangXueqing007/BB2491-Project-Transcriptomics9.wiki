@@ -1,13 +1,15 @@
 ## Contents   
 
-### Diaries
-#### Week 01, 2018     
+### Diaries   
+#### Week 03, 2018        
 [Jan 15th(A final wrap-up)]()         
+#### Week 02, 2018     
 [Jan 13rd-14th]()        
 [Jan 11st-12nd]()     
-[Jan 9th]()     
+[Jan 9th]()   
+#### Week 01, 2018       
 [Jan 3rd-6th]()       
-[Jan 2nd]()    
+[Jan 2nd](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/Jan-2nd)    
 [Jan 1st](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/Jan-1st)    
 #### Week 52, 2017    
 [Dec 29th](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/Dec-29th)   

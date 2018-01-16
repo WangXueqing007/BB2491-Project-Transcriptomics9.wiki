@@ -1,1 +1,3 @@
-* 
+* Today, regarding the significantly disturbed pathways in N->C stage, searched for their informations (e.g. pathway class, pathway map, pathway description, related diseases, etc.) mainly on KEGG pathway database.     
+   > There are so many pathways... So I only searched several of the most significant regulated pathways and share they information to the group. However, I don't have a clear clue of which pathways to include. After searching, I exclude the ones seeming to have no relationship with hepatocellular carcinoma, i.e. the pathways "melanoma" and "small cell lung cancer".         
+* Using Piano, generated pathway network graph. The biological meaning of the graphs need to be explored more though...

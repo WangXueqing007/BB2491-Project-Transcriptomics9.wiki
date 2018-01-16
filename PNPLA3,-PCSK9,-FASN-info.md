@@ -10,7 +10,7 @@ Protein classes:
 
 #### FASN:       
 Fatty acid synthase      
-> Protein classes:         
+Protein classes:         
 > Cancer-related genes       
 > Enzymes      
 > FDA approved drug targets      

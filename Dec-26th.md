@@ -6,5 +6,5 @@
    > - Number of samples: 94.    
    > - Number of individuals included: 87.     
    > - Number of individuals measured twice: 30.       
-   > - Number of individuals measured three times: 4.      
+   > - Number of individuals measured three times: 4.(Indices: H010, S004, N009, N010)      
    > - Total number of repeated samples (not individuals): 42 (30+4x3, the highly repeated ones are added 3 times each).       

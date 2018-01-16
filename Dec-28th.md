@@ -7,3 +7,13 @@
    > * After several rounds of testing and modification, the R code works fine (finally).        
 * Night:     
    > * Read the Piano vignette, wrote a draft R code for that.     
+* Results...
+   > [DESeq2_HS.tsv](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Results/DESeq2_HS.tsv)    
+   > [DESeq2_NC.tsv](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Results/DESeq2_NC.tsv)      
+   > [DESeq2_SN.tsv](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Results/DESeq2_SN.tsv)    
+   > [atlas_all_HS_DESeq2.tsv](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Results/atlas_all_HS_DESeq2.tsv)      
+   > [atlas_all_NC_DESeq2.tsv](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Results/atlas_all_NC_DESeq2.tsv)     
+   > [atlas_all_SN_DESeq2.tsv](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Results/atlas_all_SN_DESeq2.tsv)      
+   > [atlasfiltered_HS_DESeq2.tsv](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Results/atlasfiltered_HS_DESeq2.tsv)   
+   > [atlasfiltered_NC_DESeq2.tsv](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Results/atlasfiltered_NC_DESeq2.tsv)     
+   > [atlasfiltered_SN_DESeq2.tsv](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/Results/atlasfiltered_SN_DESeq2.tsv)     

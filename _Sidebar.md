@@ -2,7 +2,7 @@
 
 ### Diaries
 #### Week 01, 2018     
-[Jan 15th(A final wrap-up)]()
+[Jan 15th(A final wrap-up)]()         
 [Jan 13rd-14th]()        
 [Jan 11st-12nd]()     
 [Jan 9th]()     

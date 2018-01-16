@@ -7,3 +7,4 @@
    >Statistics: 87 individuals, 164802 transcripts (wrote in gene names) that can be mapped to genes.     
 * Then I tried to sum up all the transcripts mapping to the same gene. Initially I wrote a [code](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/scripts/04_combine_genes_failed.py).    
    >This takes a long time to run and still doesn't show the result ideally.     
+* Write codes for filtering out non-coding genes([06_proteinatlas_filter1.py](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/scripts/06_proteinatlas_filter1.py)) and not significant genes([07_p_value_filter2.py](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/blob/master/scripts/07_p_value_filter2.py)).   

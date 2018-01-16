@@ -10,9 +10,9 @@ Dec 29th
 Dec 28th    
 Dec 27th     
 Dec 26th    
-Dec 25th     
+[Dec 25th]       
 #### Week 51, 2017
-Dec 18th-24th   
+[Dec 18th-24th]()      
 #### Week 50, 2017    
 [Dec 11st-17th](https://github.com/WangXueqing007/BB2491-Project-Transcriptomics9/wiki/Dec-11st-17th)    
 #### Week 49, 2017

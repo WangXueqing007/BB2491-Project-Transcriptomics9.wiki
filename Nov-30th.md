@@ -1,4 +1,4 @@
-* Today on the course seminar we introduced our project.    
+* Today on the course seminar we introduced our project.       
 * Muhammad has uploaded the file in which transcripts were mapped to Ensembl reference genes, leaving this task no longer necessary for the rest of us. He also offer to do DESeq analysis. For me I feel like I understand the flow to a basic extent but not in detail. The most important task left for us will be literature searching in the last week. I'm thinking that perhaps I also need to try from the start? Also this is repetitive work...    
 * Information regarding the sequencing platform: Illumina HiSeq     
 * To filter human protein coding genes, HPA can be used.   
